@@ -546,6 +546,71 @@ a.contact-card:hover { transform: translateX(6px); box-shadow: var(--shadow-lg);
 .footer-socials a:hover { background: var(--pink); color: var(--plum); transform: translateY(-3px); }
 .footer-copy { font-size: 0.8rem; opacity: 0.5; }
 
+/* ==================== SPLASH SCREEN ==================== */
+#splash {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+#splash.hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.splash-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  animation: splash-rise 0.7s ease both;
+}
+@keyframes splash-rise {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: none; }
+}
+
+.splash-logo {
+  width: 80px;
+  height: 80px;
+  animation: splash-spin 1.8s ease-in-out infinite alternate;
+}
+@keyframes splash-spin {
+  from { transform: rotate(-8deg) scale(0.95); }
+  to   { transform: rotate(8deg) scale(1.05); }
+}
+
+.splash-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--plum);
+  letter-spacing: 0.04em;
+}
+
+.splash-dots {
+  display: flex;
+  gap: 0.5rem;
+}
+.splash-dots span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--mauve);
+  animation: splash-dot 1.2s ease-in-out infinite;
+}
+.splash-dots span:nth-child(2) { animation-delay: 0.2s; background: var(--pink); }
+.splash-dots span:nth-child(3) { animation-delay: 0.4s; }
+@keyframes splash-dot {
+  0%, 80%, 100% { transform: scale(0.6); opacity: 0.4; }
+  40%           { transform: scale(1.2); opacity: 1; }
+}
+
 /* ==================== RESPONSIVE ==================== */
 @media (max-width: 900px) {
   .hero {

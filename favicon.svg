@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="32" fill="#F9C4D2"/>
+  <!-- płatki kwiatu -->
+  <ellipse cx="32" cy="18" rx="5" ry="9" fill="#D4A5C9" opacity="0.9"/>
+  <ellipse cx="32" cy="46" rx="5" ry="9" fill="#D4A5C9" opacity="0.9"/>
+  <ellipse cx="18" cy="32" rx="9" ry="5" fill="#D4A5C9" opacity="0.9"/>
+  <ellipse cx="46" cy="32" rx="9" ry="5" fill="#D4A5C9" opacity="0.9"/>
+  <ellipse cx="21.5" cy="21.5" rx="5" ry="9" fill="#EBC8E0" opacity="0.85" transform="rotate(-45 21.5 21.5)"/>
+  <ellipse cx="42.5" cy="21.5" rx="5" ry="9" fill="#EBC8E0" opacity="0.85" transform="rotate(45 42.5 21.5)"/>
+  <ellipse cx="21.5" cy="42.5" rx="5" ry="9" fill="#EBC8E0" opacity="0.85" transform="rotate(45 21.5 42.5)"/>
+  <ellipse cx="42.5" cy="42.5" rx="5" ry="9" fill="#EBC8E0" opacity="0.85" transform="rotate(-45 42.5 42.5)"/>
+  <!-- środek -->
+  <circle cx="32" cy="32" r="9" fill="#5C4B5C"/>
+  <text x="32" y="37" text-anchor="middle" font-size="11" font-family="Georgia, serif" font-weight="bold" fill="#FAE1E8">N</text>
+</svg>

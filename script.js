@@ -1,3 +1,14 @@
+// ==================== SPLASH SCREEN ====================
+const splash = document.getElementById('splash');
+const SPLASH_MIN_MS = 1400;
+const splashStart = Date.now();
+
+window.addEventListener('load', () => {
+  const elapsed = Date.now() - splashStart;
+  const remaining = Math.max(0, SPLASH_MIN_MS - elapsed);
+  setTimeout(() => splash.classList.add('hidden'), remaining);
+});
+
 // ==================== NAVBAR ====================
 const navbar = document.getElementById('navbar');
 const hamburger = document.getElementById('hamburger');
