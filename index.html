@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nails Studio — Salon Paznokci</title>
+  <meta name="description" content="Profesjonalny salon paznokci. Manicure, pedicure, żel, hybryda i zdobienia. Umów wizytę już dziś!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAWIGACJA -->
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="nav-logo">
+      <i class="fa-solid fa-spa"></i>
+      Nails Studio
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link">O mnie</a></li>
+      <li><a href="#services" class="nav-link">Usługi</a></li>
+      <li><a href="#gallery" class="nav-link">Galeria</a></li>
+      <li><a href="#contact" class="nav-link">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-decoration">
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="blob blob-1">
+        <path fill="#F9C4D2" d="M42.7,-62.3C54.5,-53.2,62.5,-38.6,67.2,-22.9C71.9,-7.2,73.3,9.6,68.1,24.1C62.9,38.6,51.1,50.8,37.1,58.7C23.1,66.5,6.9,69.9,-8.8,68.3C-24.5,66.6,-39.7,59.8,-51.4,49.2C-63.1,38.6,-71.3,24.1,-72.7,9C-74.1,-6.1,-68.7,-21.9,-59.6,-34.2C-50.5,-46.5,-37.7,-55.4,-24.1,-63.4C-10.5,-71.4,3.9,-78.5,17.2,-75.5C30.5,-72.5,30.9,-71.4,42.7,-62.3Z" transform="translate(100 100)" />
+      </svg>
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="blob blob-2">
+        <path fill="#D4A5C9" d="M38.9,-52.4C51.2,-44.1,62.5,-32.7,67.1,-18.8C71.7,-4.9,69.6,11.5,63.1,25.6C56.6,39.8,45.7,51.7,32.5,58.6C19.3,65.5,3.8,67.4,-11.2,64.5C-26.2,61.6,-40.7,53.9,-51.8,42.5C-62.9,31.1,-70.6,16,-71.2,0.6C-71.8,-14.9,-65.3,-29.8,-55,-41.4C-44.7,-53,-30.6,-61.3,-16.3,-65.3C-2,-69.3,12.5,-69,24.7,-64.2C36.9,-59.3,26.6,-60.7,38.9,-52.4Z" transform="translate(100 100)" />
+      </svg>
+    </div>
+    <div class="hero-content fade-in">
+      <p class="hero-eyebrow">Witaj w</p>
+      <h1 class="hero-title">Nails Studio</h1>
+      <p class="hero-tagline">Twoje paznokcie w dobrych rękach</p>
+      <div class="hero-cta">
+        <a href="tel:+48XXXXXXXXX" class="btn btn-primary">
+          <i class="fa-solid fa-phone"></i> Zadzwoń
+        </a>
+        <a href="https://wa.me/48XXXXXXXXX" class="btn btn-secondary" target="_blank" rel="noopener">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        </a>
+      </div>
+    </div>
+    <div class="hero-image fade-in">
+      <div class="hero-img-wrapper">
+        <img src="https://placehold.co/460x520/FAE1E8/D4A5C9?text=✦+Nails+Studio" alt="Salon paznokci" />
+        <div class="hero-img-badge">
+          <i class="fa-solid fa-star"></i>
+          <span>5★ Opinie</span>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="hero-scroll-hint" aria-label="Przewiń w dół">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- O MNIE -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-img-wrap fade-in">
+        <img src="https://placehold.co/420x500/F9C4D2/5C4B5C?text=Zdjęcie" alt="Właścicielka salonu" class="about-img" />
+        <div class="about-experience">
+          <span class="exp-number">5+</span>
+          <span class="exp-label">lat doświadczenia</span>
+        </div>
+      </div>
+      <div class="about-content fade-in">
+        <p class="section-eyebrow">O mnie</p>
+        <h2 class="section-title">Pasja do pięknych paznokci</h2>
+        <p class="about-text">
+          Cześć! Jestem Ania i od ponad 5 lat zajmuję się pielęgnacją i zdobieniem paznokci.
+          Mój salon to miejsce, gdzie dbam o każdy detal — bo wierzę, że zadbane paznokcie
+          dodają pewności siebie i radości z codzienności.
+        </p>
+        <p class="about-text">
+          Używam wyłącznie sprawdzonych, bezpiecznych produktów renomowanych marek.
+          Każda wizyta to dla mnie nie tylko praca, ale prawdziwa przyjemność —
+          dlatego zawsze dbam o komfort i miłą atmosferę.
+        </p>
+        <ul class="about-perks">
+          <li><i class="fa-solid fa-check"></i> Bezpieczne, atestowane produkty</li>
+          <li><i class="fa-solid fa-check"></i> Indywidualne podejście do każdej klientki</li>
+          <li><i class="fa-solid fa-check"></i> Sterylne narzędzia i higiena na najwyższym poziomie</li>
+          <li><i class="fa-solid fa-check"></i> Ciągłe szkolenia i śledzenie trendów</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- USŁUGI I CENNIK -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-eyebrow">Cennik</p>
+        <h2 class="section-title">Usługi</h2>
+        <p class="section-subtitle">Wszystkie zabiegi wykonywane są z najwyższą starannością i dbałością o detale.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class="fa-solid fa-hand-sparkles"></i></div>
+          <h3>Manicure klasyczny</h3>
+          <p>Pielęgnacja dłoni, opracowanie skórek, kształtowanie paznokci, lakier.</p>
+          <div class="service-price">od 60 zł</div>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3>Manicure hybrydowy</h3>
+          <p>Długotrwały lakier hybrydowy — piękny wygląd nawet do 4 tygodni.</p>
+          <div class="service-price">od 90 zł</div>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class="fa-solid fa-shoe-prints"></i></div>
+          <h3>Pedicure klasyczny</h3>
+          <p>Pielęgnacja stóp, opracowanie zrogowaceń, kształtowanie paznokci, lakier.</p>
+          <div class="service-price">od 80 zł</div>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class="fa-solid fa-star"></i></div>
+          <h3>Pedicure hybrydowy</h3>
+          <p>Pedicure z użyciem lakieru hybrydowego dla trwałego efektu.</p>
+          <div class="service-price">od 110 zł</div>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class="fa-solid fa-gem"></i></div>
+          <h3>Żel / Akryl</h3>
+          <p>Przedłużanie i wzmacnianie paznokci metodą żelową lub akrylową.</p>
+          <div class="service-price">od 120 zł</div>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon"><i class="fa-solid fa-palette"></i></div>
+          <h3>Zdobienia</h3>
+          <p>Wzorki, kwiaty, french, folie, cyrkonie — twoja wyobraźnia to jedyna granica!</p>
+          <div class="service-price">od 10 zł / paznokieć</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-eyebrow">Portfolio</p>
+        <h2 class="section-title">Galeria prac</h2>
+        <p class="section-subtitle">Każdy projekt to inna historia — oto kilka moich ulubionych realizacji.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item fade-in" data-src="https://placehold.co/600x600/F9C4D2/5C4B5C?text=✦">
+          <img src="https://placehold.co/400x400/F9C4D2/5C4B5C?text=✦" alt="Realizacja 1" loading="lazy" />
+          <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+        <div class="gallery-item fade-in" data-src="https://placehold.co/600x600/FAE1E8/5C4B5C?text=✦">
+          <img src="https://placehold.co/400x400/FAE1E8/5C4B5C?text=✦" alt="Realizacja 2" loading="lazy" />
+          <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+        <div class="gallery-item fade-in" data-src="https://placehold.co/600x600/D4A5C9/fff?text=✦">
+          <img src="https://placehold.co/400x400/D4A5C9/fff?text=✦" alt="Realizacja 3" loading="lazy" />
+          <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+        <div class="gallery-item fade-in" data-src="https://placehold.co/600x600/EBC8E0/5C4B5C?text=✦">
+          <img src="https://placehold.co/400x400/EBC8E0/5C4B5C?text=✦" alt="Realizacja 4" loading="lazy" />
+          <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+        <div class="gallery-item fade-in" data-src="https://placehold.co/600x600/F9C4D2/fff?text=✦">
+          <img src="https://placehold.co/400x400/F9C4D2/fff?text=✦" alt="Realizacja 5" loading="lazy" />
+          <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+        <div class="gallery-item fade-in" data-src="https://placehold.co/600x600/FAE1E8/D4A5C9?text=✦">
+          <img src="https://placehold.co/400x400/FAE1E8/D4A5C9?text=✦" alt="Realizacja 6" loading="lazy" />
+          <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Podgląd zdjęcia">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Zamknij">&times;</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Poprzednie">&#8592;</button>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Następne">&#8594;</button>
+    <img src="" alt="" id="lightboxImg" />
+  </div>
+
+  <!-- KONTAKT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-eyebrow">Kontakt</p>
+        <h2 class="section-title">Umów wizytę</h2>
+        <p class="section-subtitle">Napisz lub zadzwoń — chętnie znajdę dla Ciebie wolny termin.</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-cards fade-in">
+          <a href="tel:+48XXXXXXXXX" class="contact-card">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="contact-info">
+              <span class="contact-label">Telefon</span>
+              <span class="contact-value">+48 XXX XXX XXX</span>
+            </div>
+          </a>
+          <a href="https://wa.me/48XXXXXXXXX" class="contact-card" target="_blank" rel="noopener">
+            <div class="contact-icon whatsapp"><i class="fa-brands fa-whatsapp"></i></div>
+            <div class="contact-info">
+              <span class="contact-label">WhatsApp</span>
+              <span class="contact-value">+48 XXX XXX XXX</span>
+            </div>
+          </a>
+          <a href="https://instagram.com/nails_studio" class="contact-card" target="_blank" rel="noopener">
+            <div class="contact-icon instagram"><i class="fa-brands fa-instagram"></i></div>
+            <div class="contact-info">
+              <span class="contact-label">Instagram</span>
+              <span class="contact-value">@nails_studio</span>
+            </div>
+          </a>
+          <div class="contact-card no-link">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-info">
+              <span class="contact-label">Adres</span>
+              <span class="contact-value">ul. Przykładowa 1<br>00-000 Miasto</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-map fade-in">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2521.9754!2d21.0122!3d52.2297!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTLCsDEzJzQ2LjkiTiAyMcKwMDAnNDQuMCJF!5e0!3m2!1spl!2spl!4v1234567890"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Lokalizacja salonu"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STOPKA -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo">
+        <i class="fa-solid fa-spa"></i> Nails Studio
+      </div>
+      <p class="footer-tagline">Twoje paznokcie w dobrych rękach</p>
+      <div class="footer-socials">
+        <a href="https://instagram.com/nails_studio" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/48XXXXXXXXX" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="tel:+48XXXXXXXXX" aria-label="Telefon"><i class="fa-solid fa-phone"></i></a>
+      </div>
+      <p class="footer-copy">&copy; <span id="year"></span> Nails Studio. Wszelkie prawa zastrzeżone.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
